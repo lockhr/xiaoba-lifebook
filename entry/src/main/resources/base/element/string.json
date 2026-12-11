@@ -1,0 +1,7 @@
+{
+  "string": [
+    {"name":"location_reason","value":"使用当前位置或拍照并记录地点时，为这条笔记标记位置。"},
+    {"name":"photo_location_reason","value":"拍照并记录地点时，为这条照片笔记标记更准确的位置。"},
+    {"name":"reminder_calendar_reason","value":"管理小八的本地提醒，让系统日历在你设定的时间发通知。"}
+  ]
+}

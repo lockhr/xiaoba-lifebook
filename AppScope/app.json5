@@ -1,0 +1,9 @@
+{
+  "app": {
+    "bundleName": "com.xiaoba.lifebook",
+    "versionCode": 580,
+    "versionName": "0.5.8",
+    "icon": "$media:app_icon_layered",
+    "label": "$string:app_name"
+  }
+}
